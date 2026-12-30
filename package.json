@@ -2,7 +2,7 @@
   "name": "iobroker.philips-tv",
   "version": "1.0.0",
   "engines": {
-    "node": ">=22.19.0"
+    "node": ">=22.22.2"
   },
   "description": "Adapter to control Philips TVs",
   "author": "AlCalzone <d.griesel@gmx.net>",
