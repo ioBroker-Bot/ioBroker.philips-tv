@@ -26,6 +26,7 @@ This adapter would not have been possible without the great work of @AlCalzone (
     ### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (bluefox) Corrected the column sizes of the user status in the configuration dialog for small displays
 
 ### 1.0.0 (2026-12-16)
